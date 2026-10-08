@@ -44,7 +44,8 @@ HTMLは画像を `/waseda-campus.webp` から読み込みますが、リポジ�
 - ドメイン有効期限: 2027-10-07
 - Cloudflare Worker名: `waseda-forum`
 - Cloudflareアカウント表示名: `Carnation Notify`（将来の変更前にアカウント一致を再確認）
-- Cloudflare DNSにはGoogleのドメイン確認用TXTとGmail用MXが設定済みとの引き継ぎ情報があります。TXTの値は検証用トークンに当たるため、このリポジトリには保存していません。DNSの正確な現在値は変更前にCloudflareの対象アカウントで確認してください。
+- 公開DNSで2026-10-08に確認したネームサーバー: `hunts.ns.cloudflare.com`、`karina.ns.cloudflare.com`。
+- 公開DNSで2026-10-08に確認したGmail用MX: 優先度 `1`、宛先 `smtp.google.com.`。Googleドメイン確認用TXTも公開DNSで確認しましたが、検証用トークンの値はこのリポジトリに保存していません。DNSの正確な状態は変更前にCloudflareの対象アカウントで確認してください。
 - 公開サイトのトップページと `/waseda-campus.webp` が確認時点でHTTP 200、`/assets/waseda-campus.webp` はHTTP 404でした。これは読み取り確認のみで、サイト設定やDNSは変更していません。
 
 ## Gmail・Google Workspaceの状態
